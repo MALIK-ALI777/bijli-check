@@ -223,8 +223,9 @@ function computeBill({ units, avgUnits, phase, hasAC, fca }) {
   let previousSlabInfo = null;
   if (slabIndex > 0) {
     const prevSlab = slabs[slabIndex - 1];
-    const prevEnergyCharge = units * prevSlab.rate;
-    const prevTotal = prevEnergyCharge + fcaCharge + (prevEnergyCharge + fcaCharge) * GST_RATE + fixed + TV_FEE;
+    const prevEnergyCharge = prevSlab.upTo * prevSlab.rate;
+    const prevFcaCharge = prevSlab.upTo * (fca || 0);
+    const prevTotal = prevEnergyCharge + prevFcaCharge + (prevEnergyCharge + prevFcaCharge) * GST_RATE + fixed + TV_FEE;
     previousSlabInfo = { rate: prevSlab.rate, total: prevTotal, threshold: prevSlab.upTo };
   }
 
@@ -234,8 +235,8 @@ function computeBill({ units, avgUnits, phase, hasAC, fca }) {
     const unitsRemaining = currentSlab.upTo - units;
     const nextSlab = slabs[slabIndex + 1];
     if (nextSlab) {
-      const nextEnergyCharge = (units + 1) * nextSlab.rate;
-      const nextFca = (units + 1) * (fca || 0);
+      const nextEnergyCharge = (currentSlab.upTo + 1) * nextSlab.rate;
+      const nextFca = (currentSlab.upTo + 1) * (fca || 0);
       const nextTotal = nextEnergyCharge + nextFca + (nextEnergyCharge + nextFca) * GST_RATE + fixed + TV_FEE;
       marginInfo = { unitsRemaining, nextRate: nextSlab.rate, jump: nextTotal - total };
     }
