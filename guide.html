@@ -132,13 +132,13 @@
     <p class="sub">Applies to everyone else. Rate shown applies to the entire month's units once that band is reached.</p>
     <table>
       <tr><th>Units</th><th>Rate (Rs/unit)</th></tr>
-      <tr><td>1 – 100</td><td>16.72</td></tr>
-      <tr><td>101 – 200</td><td>21.53</td></tr>
-      <tr><td>201 – 300</td><td>25.34</td></tr>
-      <tr><td>301 – 400</td><td>29.10</td></tr>
-      <tr><td>401 – 500</td><td>33.85</td></tr>
-      <tr><td>501 – 600</td><td>38.10</td></tr>
-      <tr><td>601 – 700</td><td>42.90</td></tr>
+      <tr><td>1 – 100</td><td>22.44</td></tr>
+      <tr><td>101 – 200</td><td>28.91</td></tr>
+      <tr><td>201 – 300</td><td>33.10</td></tr>
+      <tr><td>301 – 400</td><td>36.46</td></tr>
+      <tr><td>401 – 500</td><td>38.95</td></tr>
+      <tr><td>501 – 600</td><td>40.22</td></tr>
+      <tr><td>601 – 700</td><td>41.85</td></tr>
       <tr><td>700+</td><td>47.20</td></tr>
     </table>
   </div>
@@ -160,7 +160,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q"><span>Are these numbers guaranteed accurate?</span><span class="chevron">▾</span></div>
-        <div class="faq-a">These reflect the published domestic tariff schedule as of early 2026. NEPRA revises rates periodically and FCA changes monthly — always treat this as a strong estimate and reference tool, not a replacement for your official duplicate bill.</div>
+        <div class="faq-a">These reflect IESCO's official Tariff Guide (iesco.com.pk/tariff-guide), verified 29 Dec 2026; uniform national tariff under S.R.O. 279(I)/2026 dated 12 Feb 2026. NEPRA revises rates periodically and FCA changes monthly — always treat this as a strong estimate and reference tool, not a replacement for your official duplicate bill.</div>
       </div>
     </div>
   </div>
@@ -171,18 +171,21 @@
 </footer>
 
 <script>
+// Domestic A-1 slab rates (sanctioned load up to 5 kW), verified 29 Dec 2026
+// against IESCO's official Tariff Guide: https://www.iesco.com.pk/tariff-guide
+// (uniform national tariff, S.R.O. 279(I)/2026 dated 12 Feb 2026).
 const PROTECTED_SLABS = [
   { upTo: 100, rate: 10.54 },
   { upTo: 200, rate: 13.01 }
 ];
 const UNPROTECTED_SLABS = [
-  { upTo: 100, rate: 16.72 },
-  { upTo: 200, rate: 21.53 },
-  { upTo: 300, rate: 25.34 },
-  { upTo: 400, rate: 29.10 },
-  { upTo: 500, rate: 33.85 },
-  { upTo: 600, rate: 38.10 },
-  { upTo: 700, rate: 42.90 },
+  { upTo: 100, rate: 22.44 },
+  { upTo: 200, rate: 28.91 },
+  { upTo: 300, rate: 33.10 },
+  { upTo: 400, rate: 36.46 },
+  { upTo: 500, rate: 38.95 },
+  { upTo: 600, rate: 40.22 },
+  { upTo: 700, rate: 41.85 },
   { upTo: Infinity, rate: 47.20 }
 ];
 

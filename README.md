@@ -66,3 +66,18 @@ not the offline fallback.
 
 That means `/api/ask` isn't reachable — check that `GROQ_API_KEY` is spelled
 exactly right in step 4 and that you redeployed after adding it.
+
+## Tariff rates — source
+
+Domestic A-1 slab rates (sanctioned load up to 5 kW) in `calculator.html`
+and `guide.html` were verified on **29 Dec 2026** against IESCO's official
+Tariff Guide: https://www.iesco.com.pk/tariff-guide — the uniform national
+tariff notified as S.R.O. 279(I)/2026 dated 12 Feb 2026.
+
+- Protected: 1–100 units Rs 10.54/unit, 101–200 Rs 13.01/unit.
+- Unprotected: 1–100 Rs 22.44, 101–200 Rs 28.91, 201–300 Rs 33.10,
+  301–400 Rs 36.46, 401–500 Rs 38.95, 501–600 Rs 40.22, 601–700 Rs 41.85,
+  above 700 Rs 47.20 per unit.
+
+Rates change when a new notification is issued — re-verify against the
+IESCO guide / NEPRA before relying on them. FCA and taxes are separate.

@@ -175,18 +175,21 @@
 </footer>
 
 <script>
+// Domestic A-1 slab rates (sanctioned load up to 5 kW), verified 29 Dec 2026
+// against IESCO's official Tariff Guide: https://www.iesco.com.pk/tariff-guide
+// (uniform national tariff, S.R.O. 279(I)/2026 dated 12 Feb 2026).
 const PROTECTED_SLABS = [
   { upTo: 100, rate: 10.54 },
   { upTo: 200, rate: 13.01 }
 ];
 const UNPROTECTED_SLABS = [
-  { upTo: 100, rate: 16.72 },
-  { upTo: 200, rate: 21.53 },
-  { upTo: 300, rate: 25.34 },
-  { upTo: 400, rate: 29.10 },
-  { upTo: 500, rate: 33.85 },
-  { upTo: 600, rate: 38.10 },
-  { upTo: 700, rate: 42.90 },
+  { upTo: 100, rate: 22.44 },
+  { upTo: 200, rate: 28.91 },
+  { upTo: 300, rate: 33.10 },
+  { upTo: 400, rate: 36.46 },
+  { upTo: 500, rate: 38.95 },
+  { upTo: 600, rate: 40.22 },
+  { upTo: 700, rate: 41.85 },
   { upTo: Infinity, rate: 47.20 }
 ];
 const FIXED_CHARGE = { single: 75, three: 150 };
